@@ -8,7 +8,9 @@ Alongside my technical journey, I’m also a Toastmasters member, which has help
 
 - 👨‍💻 All of my projects are available at [https://github.com/Jawad-Alotaibi?tab=repositories](https://github.com/Jawad-Alotaibi?tab=repositories)
 
-- 📫 How to reach me **jawadk.alotaibi@gmail.com**
+- 📫 How to reach me:
+**Email: jawadk.alotaibi@gmail.com**
+**Phone: 0591013407**
 
 - 📄 Know about my experiences [https://drive.google.com/file/d/1PcmIMH12MCxcIPv8O2aPV02PX8dt9Fjn/view?usp=drive_link](https://drive.google.com/file/d/1-gA4Nmy6uvSU7IkeeYKeoPFEh0c0O0E2/view?usp=sharing)
 
