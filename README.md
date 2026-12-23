@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=jawad-alotaibi&label=Profile%20views&color=0e75b6&style=flat" alt="jawad-alotaibi" /> </p>
 
-- 🌱 Hi, I’m Jawad Alotaibi, **a fresh Software Engineering graduate and backend developer passionate about building web applications and APIs using Laravel and other modern web technologies. I’m focused on strengthening my backend development skills, improving my problem-solving abilities, and building real-world projects that reflect clean and practical software solutions.
+- 🌱 Hi, I’m Jawad Alotaibi, **a fresh Software Engineering graduate and backend developer passionate about building web applications and APIs using Laravel, Asp.Net core and other modern web technologies. I’m focused on strengthening my backend development skills, improving my problem-solving abilities, and building real-world projects that reflect clean and practical software solutions.
 Alongside my technical journey, I’m also a Toastmasters member, which has helped me develop my public speaking, leadership, and communication skills. I believe combining technical expertise with strong communication and continuous learning is essential for growing as a software engineer.**
 
 - 👨‍💻 All of my projects are available at [https://github.com/Jawad-Alotaibi?tab=repositories](https://github.com/Jawad-Alotaibi?tab=repositories)
