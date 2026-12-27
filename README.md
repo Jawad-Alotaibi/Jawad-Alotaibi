@@ -12,8 +12,6 @@ Alongside my technical journey, I’m also a Toastmasters member, which has help
 **Email: jawadk.alotaibi@gmail.com**
 **Phone: 0591013407**
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1PcmIMH12MCxcIPv8O2aPV02PX8dt9Fjn/view?usp=drive_link](https://drive.google.com/file/d/1-gA4Nmy6uvSU7IkeeYKeoPFEh0c0O0E2/view?usp=sharing)
-
 - ⚡ Fun fact **I enjoy turning complex tech problems into simple solutions—and I once gave a Toastmasters speech about debugging like a detective!**
 
 <h3 align="left">Connect with me:</h3>
